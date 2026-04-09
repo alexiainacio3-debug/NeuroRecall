@@ -1,0 +1,5 @@
+{
+  "name": "NeuroRecall",
+  "description": "A clinical neuropsychology study tool featuring active recall, blurting modules, and a Pomodoro focus timer.",
+  "requestFramePermissions": []
+}
